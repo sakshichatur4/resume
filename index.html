@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sakshi Hanamant Chatur - Student Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="#profile" class="nav-brand">Sakshi Chatur</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="nav-links" id="navLinks">
+        <a href="#profile">Profile</a>
+        <a href="#resume">Resume</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Starting Page / Profile Section -->
+    <section id="profile" class="profile-section card">
+      <div class="profile-image-wrapper">
+        <img
+          src="assets/profile.jpg"
+          alt="Profile photo of Sakshi Hanamant Chatur"
+          class="profile-image"
+        />
+      </div>
+      <h1 class="profile-name">Sakshi Hanamant Chatur</h1>
+      <p class="profile-role">Computer Science &amp; Engineering Student</p>
+      <p class="profile-college">Maratha Mandal Engineering College, Belagavi, Karnataka</p>
+      <div class="profile-meta">
+        <span>5th Semester</span>
+        <span class="separator">|</span>
+        <span>CGPA: 7.1</span>
+        <span class="separator">|</span>
+        <span>Expected Graduation: 2028</span>
+      </div>
+    </section>
+
+    <!-- Resume Section -->
+    <section id="resume" class="card resume-section">
+      <h2 class="section-title">Resume</h2>
+      <p class="section-text">
+        Click below to open my resume on a dedicated page.
+      </p>
+      <div class="resume-actions">
+        <a href="resume.html" class="btn btn-primary">View Resume</a>
+      </div>
+    </section>
+
+    <!-- Contact & Online Profiles Section -->
+    <section id="contact" class="card">
+      <h2 class="section-title">Contact &amp; Online Profiles</h2>
+      <div class="contact-grid">
+        <div class="contact-item">
+          <span class="contact-label">Location</span>
+          <span class="contact-value">Belagavi, Karnataka</span>
+        </div>
+        <div class="contact-item">
+          <span class="contact-label">Phone</span>
+          <a href="tel:9980705812" class="contact-value">9980705812</a>
+        </div>
+        <div class="contact-item">
+          <span class="contact-label">Email</span>
+          <a href="mailto:sakshichatur4@gmail.com" class="contact-value">sakshichatur4@gmail.com</a>
+        </div>
+        <div class="contact-item">
+          <span class="contact-label">GitHub</span>
+          <a href="https://github.com/sakshichatur4-art" target="_blank" rel="noopener noreferrer" class="contact-value">
+            github.com/sakshichatur4-art
+          </a>
+        </div>
+        <div class="contact-item">
+          <span class="contact-label">LinkedIn</span>
+          <a href="https://www.linkedin.com/in/sakshi-chatur-374b0843a" target="_blank" rel="noopener noreferrer" class="contact-value">
+            linkedin.com/in/sakshi-chatur-374b0843a
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>Sakshi Hanamant Chatur &mdash; Computer Science &amp; Engineering Portfolio</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
